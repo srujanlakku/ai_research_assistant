@@ -1,0 +1,7 @@
+langchain>=0.2.14
+langchain-google-genai>=1.0.3
+langchain-community>=0.2.12
+langsmith>=0.1.77
+tavily-python>=0.3.3
+python-dotenv>=1.0.1
+pydantic>=2.7.0
